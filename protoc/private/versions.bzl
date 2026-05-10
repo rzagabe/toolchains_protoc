@@ -637,4 +637,16 @@ PROTOC_VERSIONS = {
         "protoc-33.0-rc-2-win32.zip": "sha384-5PD530LzA7otnuHwVl39kJh4IXVAse1UfJ6hoCpmYU1Qcp0nfVlxZqQ9EZ4ls5wj",
         "protoc-33.0-rc-2-win64.zip": "sha384-1Qyim4hTMmZeECYF+5fCwewohWG0uOsWf1DP0PYM6v2qV6i3pXnaVGLu6N6mrkSQ",
     },
+    "v35.0-rc2": {
+        "protoc-35.0-rc-2-linux-aarch_64.zip": "sha384-zsEB1YhSWEsagt7BMbtu6pQBs0A/jsfbyJ/VspMY/+gZ6J/CguMso+KOrWZ8/Dqo",
+        "protoc-35.0-rc-2-linux-ppcle_64.zip": "sha384-7VMFMhyZPbTt2SkEDyI+be8H9hjLaJZufk6H6Hw0ytZyogFIUftYweegOMI1v+zd",
+        "protoc-35.0-rc-2-linux-s390_64.zip": "sha384-cXQP+2M3IpLyNg5xv5RvaSC45QcTt+Vji6olPuNY2AKUHkui+rk8HJiD9Xbc9Cww",
+        "protoc-35.0-rc-2-linux-x86_32.zip": "sha384-lvpdAbmYLpsQmohBmMoJ3lZ6clrL5/4YFDZfj3nXdxvDbFtKLxeGex5dCqWhzXZx",
+        "protoc-35.0-rc-2-linux-x86_64.zip": "sha384-FXaRJthlqz94UZAosgbp1stw0fcrOkJjUQnPKmG2Ly3dL9p3ysCCdCyjct1lQ/if",
+        "protoc-35.0-rc-2-osx-aarch_64.zip": "sha384-xA1y8XI6z2VtYjQitFGisb9qLHI/kCrTFsl3CK2mFpGwfqu9lWItVAlB0ejg6iP2",
+        "protoc-35.0-rc-2-osx-universal_binary.zip": "sha384-YmlgMjXWB7JHPtlkNU+a7KIRsBVMxEJwoz3YxqhuqZ8dNM3G3hbrI8S1nZKd06SN",
+        "protoc-35.0-rc-2-osx-x86_64.zip": "sha384-u2Hidmk/OBwpAvCtzY3J+nHjh9tOuPLdrfMYz33iV320IbS37+OtZbAs0Xz7OBK8",
+        "protoc-35.0-rc-2-win32.zip": "sha384-mDDN4RRfauEtwfANd5VYUVgZF6nRBS67+7kr8efLmgxAolcfzN5iK7gO62X1JLtl",
+        "protoc-35.0-rc-2-win64.zip": "sha384-nnvwLwCnmhLdeocejSIkSDh4kNTyCiQ+3rrZzNPUV3iXn63lZF5f1f9JX0/PwDD0",
+    },
 }
